@@ -1,0 +1,52 @@
+﻿# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Large dataset files and raw data
+data/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+*.rar
+
+# Model binaries & checkpoints
+models/
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+
+# Generated outputs & logs
+outputs/
+*.log
+
+# Environment variables & secrets
+.env
+.env.*
+.env.local
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
